@@ -76,8 +76,8 @@ _Add a screenshot of your final project here._
 
 ## 🧑‍💻 Author
 
-- Frontend Mentor – [@yourusername](https://www.frontendmentor.io/profile/gmdevz)
-- GitHub – [@yourusername](https://github.com/gmdevz)
+- Frontend Mentor – [@gmdevz](https://www.frontendmentor.io/profile/gmdevz)
+- GitHub – [@gmdevz](https://github.com/gmdevz)
 
 ---
 
