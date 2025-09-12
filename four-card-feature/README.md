@@ -7,7 +7,7 @@ Frontend Mentor challenges help you improve your coding skills by building reali
 
 ## 📸 Screenshot
 
-![](./screenshot.png)  
+![](./public/screenshot.png)  
 _Add a screenshot of your final project here._
 
 ---
